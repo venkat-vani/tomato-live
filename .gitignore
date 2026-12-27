@@ -1,0 +1,14 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs and generated benchmark responses
+*.log
+*.resp
+
+# Build output
+/target/
+
+# IDE settings
+/.idea/

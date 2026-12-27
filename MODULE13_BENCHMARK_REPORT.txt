@@ -1,0 +1,22 @@
+TOMATO LIVE - DISPATCH BENCHMARK
+
+Date: 27 December 2026
+
+Simulator orders: 300
+Successful assignments: 300
+Unique assigned orders: 300
+Duplicate assignments: 0
+Unassigned orders: 0
+Simulator riders: 100
+Simulator rider capacity: 300
+Capacity violations: 0
+Dispatch queue after processing: 0
+Failed queue: 1 (pre-existing failure)
+
+Assignment status: 300 ASSIGNED
+
+Rider distribution:
+99 simulator riders received 3 orders each.
+1 existing rider received 3 orders.
+
+Note: Two-minute processing duration was not independently measured.
